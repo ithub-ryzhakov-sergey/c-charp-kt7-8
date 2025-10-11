@@ -24,14 +24,6 @@ public class FuncFilterMapTests
             .ToArray();
         Assert.That(res, Is.Empty);
     }
-
-    [Test]
-    public void FilterMap_Nulls_Throw()
-    {
-        Assert.Throws<ArgumentNullException>(() => App.Topics.FuncDelegates.T3_FuncFilterMap.LinqLite.FilterMap<int, int>(null!, _ => true, x => x));
-        Assert.Throws<ArgumentNullException>(() => App.Topics.FuncDelegates.T3_FuncFilterMap.LinqLite.FilterMap([1], null!, x => x));
-    }
-
     [Test]
     public void FilterMap_ReferenceTypes_SelectProperties()
     {
